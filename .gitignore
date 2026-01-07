@@ -1,0 +1,24 @@
+# Environment
+.mypy_cache
+.ruff_cache
+.venv
+.vscode
+.env
+
+# Python byte code
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data cache
+*.cache.sqlite 
+
+# Models training
+tb_runs
+models
+
+# MAC Related
+.DS_Store
+
+# Data
+src/data/*
